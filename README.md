@@ -115,7 +115,7 @@ python3 tests/test_label_interactive.py
 ## History
 
 Started as `session_archive/` inside
-[`lobster-graph`](https://github.com/danindiana/lobster-graph) (the
+[`paper-graph`](https://github.com/danindiana/paper-graph) (the
 `paper_processor` pipeline), sharing that project's Neo4j graph so a
 session's concepts cross-linked automatically with AI/ML paper concepts.
 Extracted here as a standalone, containerized tool — trading that automatic

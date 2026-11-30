@@ -27,7 +27,7 @@ diagrams), laid out by the real GPU `layout` service and rendered by the actual 
 ## Relationship to `paper_processor`
 
 This started life as `paper_processor/neo4j_viz/cosmos_server.py` +
-`cosmos_dashboard.html` (the "Lobster Graph — CosmosGL Dashboard", port 8686 in that
+`cosmos_dashboard.html` (the "PaperGraph — CosmosGL Dashboard", port 8686 in that
 project). That version has no Dockerfile for the dashboard itself (only its Neo4j is
 containerized), and its JS bundle (`cosmos_bundle.js`) was committed pre-built with no
 source ever checked in — only `node_modules/` and a lockfile survive.
