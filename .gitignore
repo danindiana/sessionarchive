@@ -3,3 +3,7 @@ data/
 __pycache__/
 *.pyc
 *.egg-info/
+
+# Host-local Docker Compose overrides (e.g. LAN-exposed ports requiring
+# matching host firewall rules) — never a published project default
+docker-compose.override.yml
